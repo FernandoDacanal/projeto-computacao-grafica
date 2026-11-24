@@ -1,0 +1,110 @@
+{
+  "schema": "extractunitypackage-bulk-export-v1",
+  "buildId": "f8e47f838bf5",
+  "mode": "shared-textures",
+  "part": 1,
+  "files": [
+    {
+      "source": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_campfire_001.fbx",
+      "output": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_campfire_001.glb",
+      "textures": "shared",
+      "externalizedImages": 1
+    },
+    {
+      "source": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_campfire_002.fbx",
+      "output": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_campfire_002.glb",
+      "textures": "embedded",
+      "externalizedImages": 0
+    },
+    {
+      "source": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_campfire_003.fbx",
+      "output": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_campfire_003.glb",
+      "textures": "shared",
+      "externalizedImages": 1
+    },
+    {
+      "source": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_campfire_004.fbx",
+      "output": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_campfire_004.glb",
+      "textures": "embedded",
+      "externalizedImages": 0
+    },
+    {
+      "source": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_campfire_005.fbx",
+      "output": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_campfire_005.glb",
+      "textures": "embedded",
+      "externalizedImages": 0
+    },
+    {
+      "source": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_irontorch_001.fbx",
+      "output": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_irontorch_001.glb",
+      "textures": "embedded",
+      "externalizedImages": 0
+    },
+    {
+      "source": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_irontorch_002.fbx",
+      "output": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_irontorch_002.glb",
+      "textures": "shared",
+      "externalizedImages": 1
+    },
+    {
+      "source": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_irontorch_003.fbx",
+      "output": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_irontorch_003.glb",
+      "textures": "embedded",
+      "externalizedImages": 0
+    },
+    {
+      "source": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_planks_001.fbx",
+      "output": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_planks_001.glb",
+      "textures": "embedded",
+      "externalizedImages": 0
+    },
+    {
+      "source": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_planks_002.fbx",
+      "output": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_planks_002.glb",
+      "textures": "embedded",
+      "externalizedImages": 0
+    },
+    {
+      "source": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_props_candle_01.fbx",
+      "output": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_props_candle_01.glb",
+      "textures": "embedded",
+      "externalizedImages": 0
+    },
+    {
+      "source": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_props_candle_02.fbx",
+      "output": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_props_candle_02.glb",
+      "textures": "embedded",
+      "externalizedImages": 0
+    },
+    {
+      "source": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_torch_001.fbx",
+      "output": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_torch_001.glb",
+      "textures": "embedded",
+      "externalizedImages": 0
+    },
+    {
+      "source": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_torch_002.fbx",
+      "output": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_torch_002.glb",
+      "textures": "embedded",
+      "externalizedImages": 0
+    },
+    {
+      "source": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_torch_003.fbx",
+      "output": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_torch_003.glb",
+      "textures": "embedded",
+      "externalizedImages": 0
+    },
+    {
+      "source": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_trashcan_001.fbx",
+      "output": "Assets/Piloto Studio/Campfire And Torches Pack/Models/SM_trashcan_001.glb",
+      "textures": "embedded",
+      "externalizedImages": 0
+    },
+    {
+      "source": "Assets/Piloto Studio/Models/InfiniteBackground_Better.fbx",
+      "output": "Assets/Piloto Studio/Models/InfiniteBackground_Better.glb",
+      "textures": "embedded",
+      "externalizedImages": 0
+    }
+  ]
+}

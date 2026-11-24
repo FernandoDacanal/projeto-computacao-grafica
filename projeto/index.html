@@ -3,42 +3,116 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Floresta Low-Poly</title>
+    <title>Floresta Low-Poly — Mundo Explorável Three.js</title>
     <style>
+      * {
+        box-sizing: border-box;
+      }
       body {
         margin: 0;
         overflow: hidden;
         background: #080e16;
-        font-family: monospace;
-      }
-
-      #hud {
-        position: fixed;
-        left: 16px;
-        bottom: 16px;
-        color: white;
-        background: #080e16cc;
-        padding: 12px 16px;
-        line-height: 1.7;
-        border: 1px solid #52604e;
-        pointer-events: none;
+        font-family: 'Consolas', 'Courier New', monospace;
+        color: #e0e6ed;
+        user-select: none;
       }
 
       #title {
         position: fixed;
         top: 16px;
-        left: 16px;
-        color: #e8d6a1;
-        letter-spacing: 2px;
-        font-size: 18px;
+        left: 20px;
+        color: #f6d89b;
+        letter-spacing: 3px;
+        font-size: 20px;
+        font-weight: bold;
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
+        pointer-events: none;
+        z-index: 10;
+      }
+
+      #subtitle {
+        position: fixed;
+        top: 42px;
+        left: 20px;
+        color: #8fa3b7;
+        font-size: 11px;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        pointer-events: none;
+        z-index: 10;
+      }
+
+      #hud {
+        position: fixed;
+        left: 20px;
+        bottom: 20px;
+        color: #d8e2ec;
+        background: rgba(8, 14, 22, 0.85);
+        backdrop-filter: blur(6px);
+        padding: 14px 18px;
+        line-height: 1.6;
+        border: 1px solid #334433;
+        border-radius: 8px;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.6);
+        pointer-events: none;
+        font-size: 13px;
+        max-width: 380px;
+        z-index: 10;
+      }
+
+      #hud kbd {
+        background: #1e293b;
+        border: 1px solid #475569;
+        border-radius: 4px;
+        padding: 1px 6px;
+        font-size: 11px;
+        color: #f1f5f9;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+      }
+
+      #hud .section-title {
+        color: #e2b35b;
+        font-weight: bold;
+        margin-bottom: 4px;
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+
+      /* Customização do painel lil-gui */
+      .lil-gui {
+        --background-color: rgba(12, 18, 28, 0.92) !important;
+        --text-color: #e2e8f0 !important;
+        --title-background-color: #1a2636 !important;
+        --widget-color: #243346 !important;
+        --hover-color: #334760 !important;
+        --focus-color: #3b82f6 !important;
+        --number-color: #38bdf8 !important;
+        --string-color: #4ade80 !important;
+        border: 1px solid #334455 !important;
+        border-radius: 8px !important;
+        overflow: hidden !important;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6) !important;
+        font-family: 'Consolas', 'Courier New', monospace !important;
       }
     </style>
   </head>
   <body>
     <div id="title">THE WOODS</div>
+    <div id="subtitle">IFSP São João da Boa Vista — Computação Gráfica</div>
     <div id="hud">
-      WASD / Setas — Movimentar<br />
-      F — Ligar / desligar o lampião
+      <div class="section-title">Navegação & Exploração</div>
+      <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> / Setas — Movimentar<br />
+      <kbd>Mouse</kbd> / <kbd>Q</kbd> <kbd>E</kbd> — Girar câmera orbital<br />
+      <kbd>Scroll</kbd> — Zoom dinâmico<br />
+      <kbd>F</kbd> — Ligar / Desligar Lampião (SpotLight)<br />
+      <div class="section-title" style="margin-top: 8px;">Pipeline de Diagnóstico</div>
+      <kbd>F1</kbd> — Frustum Culling (Vista Superior)<br />
+      <kbd>F2</kbd> — Wireframe Geral<br />
+      <kbd>F3</kbd> — Z-Buffer (Profundidade)<br />
+      <kbd>F4</kbd> — Alternar Back-Face Culling<br />
+      <kbd>F5</kbd> — Alternar Frustum Culling dos Objetos<br />
+      <kbd>H</kbd> — Ocultar / Exibir Painel GUI
     </div>
     <script type="module" src="main.js"></script>
   </body>
