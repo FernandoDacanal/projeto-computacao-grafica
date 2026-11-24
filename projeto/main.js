@@ -325,7 +325,7 @@ lanternSpot.shadow.bias = -0.0005;
 lanternLightGroup.add(lanternSpot);
 
 const lanternSpotTarget = new THREE.Object3D();
-lanternSpotTarget.position.set(0, -0.6, -8);
+lanternSpotTarget.position.set(0, -0.6, 8);
 lanternLightGroup.add(lanternSpotTarget);
 lanternSpot.target = lanternSpotTarget;
 
@@ -767,37 +767,6 @@ gltfLoader.load(
   (err) => console.error('[ERRO GLB] Falha ao carregar axe.glb:', err)
 );
 
-// 5. CARREGAR PERSONAGEM ESQUELETO (GLTF/GLB)
-gltfLoader.load(
-  '/models/skeleton.glb',
-  (gltf) => {
-    console.log('[MODELO GLB CARREGADO] skeleton.glb com sucesso!');
-    const skeleton = gltf.scene;
-    skeleton.scale.setScalar(0.72);
-    skeleton.position.set(0, 0, 0);
-    skeleton.rotation.y = Math.PI; // Alinha com a orientação do grupo player
-
-    skeleton.traverse((child) => {
-      if (child.isMesh) {
-        child.castShadow = true;
-        child.receiveShadow = true;
-        if (child.material) {
-          child.material.roughness = 0.8;
-          child.material.metalness = 0.1;
-        }
-      }
-    });
-
-    player.add(skeleton);
-
-    // Oculta a geometria provisória
-    placeholderBody.visible = false;
-    placeholderHead.visible = false;
-  },
-  undefined,
-  (err) => console.error('[ERRO GLB] Falha ao carregar skeleton.glb:', err)
-);
-
 // =============================================================================
 // 8. CONTROLES, NAVEGAÇÃO E CÂMERA EM TERCEIRA PESSOA ORBITAL
 // =============================================================================
@@ -1051,7 +1020,7 @@ function updateFrustumView() {
 // =============================================================================
 // 9. PAINEL DE CONTROLE INTERATIVO (lil-gui) (Requisito 3.3)
 // =============================================================================
-const gui = new GUI({ title: 'Painel do Projeto' });
+const gui = new GUI({ title: 'Modo Desenvolvedor' });
 gui.domElement.style.position = 'fixed';
 gui.domElement.style.top = '16px';
 gui.domElement.style.right = '16px';
@@ -1078,7 +1047,7 @@ const guiParams = {
 };
 
 // Pasta: Pipeline de Diagnóstico
-const diagFolder = gui.addFolder('Pipeline de Diagnóstico');
+const diagFolder = gui.addFolder('Informações da cena');
 diagFolder
   .add(guiParams, 'diagnostic', ['Nenhum', 'Frustum Culling', 'Wireframe', 'Z-Buffer'])
   .name('Modo Ativo')
@@ -1111,7 +1080,7 @@ const infoGeomsController = diagFolder.add(guiParams, 'geometries').name('Geomet
 const infoTexsController = diagFolder.add(guiParams, 'textures').name('Texturas').listen().disable();
 
 // Pasta: Iluminação
-const lightFolder = gui.addFolder('Iluminação Justificada');
+const lightFolder = gui.addFolder('Parâmetros da Iluminação');
 lightFolder
   .add(guiParams, 'lanternOn')
   .name('Lampião (F)')
