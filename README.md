@@ -245,8 +245,3 @@ Em conformidade com as diretrizes do curso:
   * Sistemas de pós-processamento com *bloom* exagerado que fugiam do estilo gráfico nostálgico *low-poly* delimitado na proposta.
 
 ---
-
-## 12. Vídeo de Demonstração
-
-* **Duração:** ~90 segundos (entre 60 e 120 segundos)  
-* **Apresentação em Vídeo:** [Link do Vídeo no YouTube / GitHub Releases](https://youtu.be/SEU_LINK_AQUI) *(Adicionar link definitivo antes da entrega final)*
